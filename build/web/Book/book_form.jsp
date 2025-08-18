@@ -26,11 +26,11 @@
             <input type="hidden" name="id" value="<%= book.getId() %>">
         <% } %>
 
-        <p>Tiêu đề: <input type="text" name="title" value="<%= book != null ? book.getTitle() : "" %>"></p>
-        <p>Tác giả: <input type="text" name="author" value="<%= book != null ? book.getAuthor() : "" %>"></p>
-        <p>NXB: <input type="text" name="publisher" value="<%= book != null ? book.getPublisher() : "" %>"></p>
-        <p>Giá: <input type="number" step="0.01" name="price" value="<%= book != null ? book.getPrice() : "" %>"></p>
-        <p>Số lượng: <input type="number" name="stockQuantity" value="<%= book != null ? book.getStockQuantity() : "" %>"></p>
+        <p>Title: <input type="text" name="title" value="<%= book != null ? book.getTitle() : "" %>"></p>
+        <p>Author: <input type="text" name="author" value="<%= book != null ? book.getAuthor() : "" %>"></p>
+        <p>Publisher: <input type="text" name="publisher" value="<%= book != null ? book.getPublisher() : "" %>"></p>
+        <p>Price: <input type="number" step="0.01" name="price" value="<%= book != null ? book.getPrice() : "" %>"></p>
+        <p>Quantity: <input type="number" name="stockQuantity" value="<%= book != null ? book.getStockQuantity() : "" %>"></p>
 
         <p>
             <input type="submit" value="Submit">
